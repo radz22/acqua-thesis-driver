@@ -1,3 +1,4 @@
+
 {
   "cli": {
     "version": ">= 15.0.0"
@@ -5,14 +6,38 @@
   "build": {
     "development": {
       "developmentClient": true,
-      "distribution": "internal"
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://backend-development-cdcfa994.up.railway.app",
+        "EXPO_PUBLIC_APP_ROLE": "driver",
+        "EXPO_PUBLIC_GOOGLE_MAPS_API_KEY": "AIzaSyC8T6mvpNCJONGNOaCkxIY3quFVGr8ETHc",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "666974768377-gkfo7j16pabslpp7t7f1aaqva15in394.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID": "666974768377-jf7kehl7aebsrimn0hckjvckarejs34r.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "988381098408-ljmd84opmok6gnjn617257pe3ro5k6uv.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_MAPS_KEY": "AIzaSyC8T6mvpNCJONGNOaCkxIY3quFVGr8ETHc"
+      }
     },
     "preview": {
-      "distribution": "internal"
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://backend-development-cdcfa994.up.railway.app",
+        "EXPO_PUBLIC_APP_ROLE": "driver",
+        "EXPO_PUBLIC_GOOGLE_MAPS_API_KEY": "AIzaSyC8T6mvpNCJONGNOaCkxIY3quFVGr8ETHc",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "666974768377-gkfo7j16pabslpp7t7f1aaqva15in394.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID": "666974768377-jf7kehl7aebsrimn0hckjvckarejs34r.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "988381098408-ljmd84opmok6gnjn617257pe3ro5k6uv.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_MAPS_KEY": "AIzaSyC8T6mvpNCJONGNOaCkxIY3quFVGr8ETHc"
+      }
     },
     "production": {
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://your-backend.up.railway.app"
+        "EXPO_PUBLIC_API_URL": "https://backend-development-cdcfa994.up.railway.app",
+        "EXPO_PUBLIC_APP_ROLE": "driver",
+        "EXPO_PUBLIC_GOOGLE_MAPS_API_KEY": "AIzaSyC8T6mvpNCJONGNOaCkxIY3quFVGr8ETHc",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "666974768377-gkfo7j16pabslpp7t7f1aaqva15in394.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID": "666974768377-jf7kehl7aebsrimn0hckjvckarejs34r.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "988381098408-ljmd84opmok6gnjn617257pe3ro5k6uv.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_MAPS_KEY": "AIzaSyC8T6mvpNCJONGNOaCkxIY3quFVGr8ETHc"
       }
     }
   },
