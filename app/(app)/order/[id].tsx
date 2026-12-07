@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { Platform } from "react-native";
 import { useLocalSearchParams, useNavigation, useRouter } from "expo-router";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { useSystemBottomInset } from "@/lib/insets";
 import { Pressable, ScrollView, Text, View } from "@/src/tw";
 import { Button } from "@/components/ui/button";
 import { toast } from "@/components/ui/toast";
@@ -21,7 +21,7 @@ import { getOrCreateConversation } from "@/lib/conversations";
 import { hasValidCoordinates, navigateToStop } from "@/lib/navigation";
 
 export default function OrderDetailsScreen() {
-  const insets = useSafeAreaInsets();
+  const bottomInset = useSystemBottomInset();
   const navigation = useNavigation();
   const router = useRouter();
   const params = useLocalSearchParams<{ id: string }>();
@@ -178,7 +178,7 @@ export default function OrderDetailsScreen() {
         {booking.status === "COMPLETED" ? (
           <DeliveryProof imageUrl={booking.deliveryImageUrl} completedAt={booking.completedAt} />
         ) : null}
-        <View style={{ height: insets.bottom }} />
+        <View style={{ height: bottomInset }} />
       </ScrollView>
     </View>
   );

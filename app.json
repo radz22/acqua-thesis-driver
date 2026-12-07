@@ -7,12 +7,6 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
-    "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#222222"
-    },
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.z0.nativeapp"
@@ -20,10 +14,9 @@
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#102e50"
       },
-      "package": "com.z0.nativeapp",
-      "usesCleartextTraffic": true
+      "package": "com.z0.nativeapp"
     },
     "web": {
       "bundler": "metro",
@@ -31,7 +24,24 @@
     },
     "plugins": [
       "expo-router",
-      "expo-secure-store"
+      "expo-secure-store",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/logo.png",
+          "imageWidth": 160,
+          "resizeMode": "contain",
+          "backgroundColor": "#102e50"
+        }
+      ]
     ],
     "extra": {
       "router": {},

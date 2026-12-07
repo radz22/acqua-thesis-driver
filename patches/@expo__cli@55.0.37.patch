@@ -1,5 +1,5 @@
 diff --git a/build/src/start/doctor/apple/SimulatorAppPrerequisite.js b/build/src/start/doctor/apple/SimulatorAppPrerequisite.js
-index 886f915e3e031f7aa97d7da89b0f44056d3040d6..f08d1a40dbc48f7967f102b16035ebf59e75d850 100644
+index 886f915..f08d1a4 100644
 --- a/build/src/start/doctor/apple/SimulatorAppPrerequisite.js
 +++ b/build/src/start/doctor/apple/SimulatorAppPrerequisite.js
 @@ -79,37 +79,48 @@ function _interop_require_wildcard(obj, nodeInterop) {
@@ -88,7 +88,7 @@ index 886f915e3e031f7aa97d7da89b0f44056d3040d6..f08d1a40dbc48f7967f102b16035ebf5
              // make sure we can run simctl
              await (0, _spawnasync().default)('xcrun', [
 diff --git a/build/src/start/platforms/ios/AppleDeviceManager.js b/build/src/start/platforms/ios/AppleDeviceManager.js
-index 725db8a45400a41d06772c75b7a2f608ef30bc0b..a2c650d4eca371900bf93943b12e6eafa33bd8d0 100644
+index 725db8a..a2c650d 100644
 --- a/build/src/start/platforms/ios/AppleDeviceManager.js
 +++ b/build/src/start/platforms/ios/AppleDeviceManager.js
 @@ -268,8 +268,16 @@ class AppleDeviceManager extends _DeviceManager.DeviceManager {
@@ -111,7 +111,7 @@ index 725db8a45400a41d06772c75b7a2f608ef30bc0b..a2c650d4eca371900bf93943b12e6eaf
      getExpoGoAppId() {
          return EXPO_GO_BUNDLE_IDENTIFIER;
 diff --git a/build/src/start/platforms/ios/ensureSimulatorAppRunning.js b/build/src/start/platforms/ios/ensureSimulatorAppRunning.js
-index 31296bcbc7a079acf2e5cd5020881fb001897d7d..fe9313e7e61fdca350bdc144d4e9f5a4e7a09847 100644
+index 31296bc..fe9313e 100644
 --- a/build/src/start/platforms/ios/ensureSimulatorAppRunning.js
 +++ b/build/src/start/platforms/ios/ensureSimulatorAppRunning.js
 @@ -95,7 +95,7 @@ async function waitForSimulatorAppToStart({ maxWaitTime } = {}) {
@@ -161,3 +161,4 @@ index 31296bcbc7a079acf2e5cd5020881fb001897d7d..fe9313e7e61fdca350bdc144d4e9f5a4
  }
  
  //# sourceMappingURL=ensureSimulatorAppRunning.js.map
+\ No newline at end of file
