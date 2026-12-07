@@ -12,6 +12,7 @@ import {
 import { useFocusEffect, useRouter } from "expo-router";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { useSystemBottomInset } from "@/lib/insets";
 import { openSettings } from "expo-linking";
 import * as SecureStore from "expo-secure-store";
 import { ActivityIndicator, Pressable, Text, TextInput, View } from "@/src/tw";
@@ -81,6 +82,7 @@ function mergeMessages(current: LocalMessage[], incoming: LocalMessage) {
 
 export function ChatThread({ conversationId }: { conversationId: string }) {
   const insets = useSafeAreaInsets();
+  const bottomInset = useSystemBottomInset();
   const router = useRouter();
   const { user } = useAppSession();
   const {
@@ -624,7 +626,7 @@ export function ChatThread({ conversationId }: { conversationId: string }) {
 
         <View
           className="flex-row items-end gap-2 border-t border-line px-3 pt-2"
-          style={{ paddingBottom: keyboardVisible ? 8 : Math.max(insets.bottom, 10) }}
+          style={{ paddingBottom: keyboardVisible ? 8 : Math.max(bottomInset, 10) }}
         >
           <Pressable
             accessibilityRole="button"

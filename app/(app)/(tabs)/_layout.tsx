@@ -2,8 +2,13 @@ import { Tabs } from "expo-router";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import { colors } from "@/constants/colors";
 import { useMessaging } from "@/components/app/messaging-context";
+import { useSystemBottomInset } from "@/lib/insets";
+
+const TAB_BAR_ITEM_HEIGHT = 49;
+const TAB_BAR_PADDING_TOP = 6;
 
 export default function TabsLayout() {
+  const bottomInset = useSystemBottomInset();
   const { unreadCount } = useMessaging();
 
   return (
@@ -16,7 +21,9 @@ export default function TabsLayout() {
         tabBarStyle: {
           backgroundColor: colors.brand,
           borderTopWidth: 0,
-          paddingTop: 6,
+          paddingTop: TAB_BAR_PADDING_TOP,
+          paddingBottom: bottomInset,
+          height: TAB_BAR_ITEM_HEIGHT + TAB_BAR_PADDING_TOP + bottomInset,
         },
       }}
     >

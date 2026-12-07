@@ -4,4 +4,4 @@ onlyBuiltDependencies:
   - node-datachannel
 
 patchedDependencies:
-  '@expo/cli@55.0.16': patches/@expo__cli@55.0.16.patch
+  '@expo/cli@55.0.37': patches/@expo__cli@55.0.37.patch
