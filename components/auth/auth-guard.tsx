@@ -1,7 +1,8 @@
 import { useEffect } from "react";
 import { useRouter } from "expo-router";
 import { useAppSession } from "@/hooks/use-session";
-import { View, Text, ActivityIndicator } from "@/src/tw";
+import { View, Text } from "@/src/tw";
+import { BrandLoader } from "@/components/ui/brand-loader";
 import { Button } from "@/components/ui/button";
 import { signOut } from "@/lib/auth-client";
 import { APP_ROLE } from "@/constants";
@@ -30,11 +31,7 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
   }, [isLoading, isAuthenticated, emailVerified, user?.email, router]);
 
   if (isLoading) {
-    return (
-      <View className="flex-1 items-center justify-center bg-white">
-        <ActivityIndicator className="text-ink-muted" />
-      </View>
-    );
+    return <BrandLoader />;
   }
 
   if (!isAuthenticated || !emailVerified) {
