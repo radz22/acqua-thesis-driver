@@ -62,6 +62,7 @@
   },
   "devDependencies": {
     "@types/react": "~19.2.14",
+    "eas-cli": "^28.2.0",
     "eslint": "^9.0.0",
     "expo-device-hub": "0.21.0",
     "prettier": "^3.4.0",

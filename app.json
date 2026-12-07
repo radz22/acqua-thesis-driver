@@ -9,14 +9,14 @@
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.z0.nativeapp"
+      "bundleIdentifier": "com.aquabest.driver"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#102e50"
       },
-      "package": "com.z0.nativeapp"
+      "package": "com.aquabest.driver"
     },
     "web": {
       "bundler": "metro",
@@ -46,7 +46,7 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "d78bfcd9-d1fd-4fff-a892-a12d12583bdd"
+        "projectId": "b1419af2-b628-44a2-afa8-79452ea156b3"
       }
     }
   }
